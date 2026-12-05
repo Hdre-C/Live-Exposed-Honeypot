@@ -1,6 +1,8 @@
 # Phase 10 — Reporting
 
-The final phase documents the incident, findings, and response actions.
+An Azure-hosted honeypot captured two separate compromises: unauthorized Windows administrator access and MySQL root access, resulting in database modification and the creation of a ransom message.
+
+The endpoint was isolated, forensic evidence was collected, security configurations were hardened, and the affected database was restored.
 
 ## Full Incident Report
 
