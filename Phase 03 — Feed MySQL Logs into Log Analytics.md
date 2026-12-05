@@ -2,6 +2,9 @@
 
 In this phase, the MySQL logs from the honeypot VM are collected with the **Azure Monitor Agent (AMA)** and sent to the **Log Analytics Workspace** for KQL analysis.
 
+Centralized log collection allows database activity to be investigated alongside other security telemetry.
+
+
 ---
 
 ## 1. Create the Data Collection Rule
