@@ -2,6 +2,17 @@
 ![Honeypot Architecture](https://i.imgur.com/gSl6Wkp.png)
 
 Before exposing the honeypot, I built the **Azure environment and logging pipeline** needed to capture and investigate attacker activity.
+
+| Component | Purpose |
+|---|---|
+| Azure Virtual Network | Provides the network environment for the honeypot |
+| Network Security Group | Controls inbound and outbound network access |
+| Windows 11 VM | Provides the monitored endpoint |
+| MySQL | Simulates a database service targeted by attackers |
+| Azure Monitor Agent | Collects and forwards MySQL log data |
+| Log Analytics Workspace | Centralizes logs for investigation using KQL |
+| Microsoft Sentinel | Provides centralized security monitoring and detection |
+| Microsoft Defender for Endpoint | Provides endpoint telemetry and incident response capabilities |
 ---
 ## 1. Attacker Traffic → Honeypot
 
