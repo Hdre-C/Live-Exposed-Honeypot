@@ -1,6 +1,9 @@
 # Phase 1 — Build the VM Honeypot
 
-In this phase, I deployed the **Windows 11 VM** that will act as the honeypot. The VM remains locked down while the environment is being configured.
+In this phase, I deployed the **Windows 11 VM** that will act as the honeypot. The VM remains locked down while the environment is being configured on Azure.
+
+An Azure-hosted virtual machine provides a controlled environment for observing external attacker activity without using a personal or production endpoint.
+
 ---
 ## 1. Deploy the Windows 11 VM
 
