@@ -34,7 +34,7 @@ After installation, I opened **MySQL Workbench**, created a new connection, and 
 
 ## 3. Populate the Database
 
-The provided `db_info_import.sql` script was imported into MySQL Workbench to create a realistic dummy corporate database.
+`db_info_import.sql` script was imported into MySQL Workbench to create a realistic dummy corporate database.
 
 The import created the schema:
 
