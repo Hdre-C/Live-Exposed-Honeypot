@@ -4,6 +4,8 @@ In this phase, I created **Microsoft Sentinel Analytics Rules** to detect succes
 
 The VM is still locked down during this phase so the detections can be tested against a clean baseline.
 
+Any alert that comes up after the VM is exposed does not automatically confirm a compromise. Authentication outcomes, affected accounts, source addresses, and subsequent activity must be reviewed before reaching a conclusion.
+
 ---
 
 ## 1. Successful VM Login Detection
