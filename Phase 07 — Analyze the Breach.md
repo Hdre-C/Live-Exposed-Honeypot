@@ -187,7 +187,7 @@ This confirmed unauthorized modification of the MySQL database.
 
 ---
 
-## Phase 6 Findings
+## Phase 7 Findings
 
 The investigation identified two compromise paths.
 
@@ -200,6 +200,14 @@ The session was followed by interactive process and network activity.
 ### MySQL Server
 
 `64.89.163.94` successfully accessed MySQL using the `root` account and modified the database by creating a ransom table and inserting a Bitcoin payment message.
+
+### MITRE ATT&CK Mapping
+
+| Observed Behavior | Technique | Technique ID |
+|---|---|---|
+| Unauthorized administrator access | Valid Accounts | T1078 |
+| Remote Desktop access | Remote Desktop Protocol | T1021.001 |
+
 
 ---
 
